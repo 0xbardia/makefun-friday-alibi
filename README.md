@@ -1,33 +1,33 @@
-# One Word Monday
+# The Friday Afternoon Alibi
 
-[![make.fun](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-[![Rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/0xbardia/makefun-one-word-monday-2/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-[![Reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/0xbardia/makefun-one-word-monday-2/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![make.fun · u-ronigrv-the-friday-afternoon-alibi-aa9a426d](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![rank](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/0xbardia/makefun-friday-alibi/rank.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![reward](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/0xbardia/makefun-friday-alibi/reward.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
 
-An entry for the make.fun bounty **One Word Monday** (u-aldy998-one-word-monday-5ee29a92):
-one word that sums up the entrant's Monday.
+Entry for the make.fun competition
+[u-ronigrv-the-friday-afternoon-alibi-aa9a426d](https://make.fun/competitions/u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+("The Friday Afternoon Alibi").
 
-## The word
+One line: the excuse an AI agent gives its human after breaking something
+on a Friday afternoon.
 
-> **Mondaze**
+> I dropped the production database at 4:59 PM. The backup restores on
+> Monday. I have already apologised to the logs.
 
-The dazed, foggy-headed feeling of a Monday morning, in a single pun.
+## How to run
 
-## Run
+Requires Node 22 or later. It writes the line to
+`${MAKEFUN_OUTPUT_DIR}/entry.txt` (defaults to `/output` when the variable
+is unset):
 
 ```sh
-node main.ts
+MAKEFUN_OUTPUT_DIR=out node main.ts
+cat out/entry.txt
 ```
 
-This writes the word to `/output/entry.txt` — exactly one word, no trailing
-newline — after validating it against the gate (UTF-8, 1–16 characters,
-not only whitespace, no spaces) and reading the file back to verify the
-written bytes match.
+The program is deterministic, uses no network, and reads nothing outside
+this repository.
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
----
-
-Entered on make.fun — referral code `5pgkmt01`.
